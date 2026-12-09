@@ -20,3 +20,5 @@
 2. Скопируйте `.env.example` в `.env` и заполните
 3. `pip install -r requirements.txt`
 4. `python main.py`
+
+## Демо версия: [t.me/leadddbottt_bot](t.me/leadddbottt_bot)
